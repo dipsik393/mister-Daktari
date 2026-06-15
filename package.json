@@ -1,0 +1,15 @@
+{
+  "name": "daktarihub",
+  "version": "1.0.0",
+  "description": "Fullstack Hospital System",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run dev --prefix backend\" \"npm run dev--prefix frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
